@@ -4,7 +4,7 @@ import sys
 import csv
 from pathlib import Path
 
-BASE_DIR = Path("/Users/federicoperrone/Desktop/Università/TesiFinale")
+BASE_DIR = Path(__file__).resolve().parent
 
 scripts = [
     "create_pdb_splits.py",
@@ -12,7 +12,7 @@ scripts = [
     "create_dataset_splits.py",
     "test_dataset.py",
     "test_model.py",
-    "train_fixed.py",
+    "train.py",
     "evaluate_model.py",
     "predict_visualize_fixed.py",
 ]

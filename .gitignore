@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Ambienti virtuali
+venv/
+.venv/
+env/
+
+# Dataset generati
+cif_files/
+distance_maps/
+
+# File generati
+*.csv
+*.png
+*.pth
+*.log
+*.txt
+
+# Jupyter
+.ipynb_checkpoints/

@@ -15,7 +15,7 @@ from pathlib import Path
 import requests
 
 
-N_PROTEINS = 400
+N_PROTEINS = 10
 SEED = 42
 
 TRAIN_RATIO = 0.70
